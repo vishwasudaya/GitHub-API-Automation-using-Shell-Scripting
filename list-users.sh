@@ -7,9 +7,6 @@ API_URL="https://api.github.com"
 USERNAME=$username
 TOKEN=$token
 
-# function used to display with the repo name empty while cmd line aurguments
-helper()
-
 
 # User and Repository information
 REPO_OWNER=$1
@@ -38,14 +35,6 @@ function list_users_with_read_access {
         echo "Users with read access to ${REPO_OWNER}/${REPO_NAME}:"
         echo "$collaborators"
     fi
-}
-
-function helper {
-expected_cnmd_args=2
-if [#$ -ne $expecyed_cmd_args]; then
-echo "Please execute the ecript with required cmd args"
-echo "asd" 
-fi
 }
 
 # Main script
